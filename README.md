@@ -215,6 +215,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/MufeeZ18/LeetCode-18/tree/master/0022-generate-parentheses) |
 | [0037-sudoku-solver](https://github.com/MufeeZ18/LeetCode-18/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/MufeeZ18/LeetCode-18/tree/master/0039-combination-sum) |
+| [0077-combinations](https://github.com/MufeeZ18/LeetCode-18/tree/master/0077-combinations) |
 ## Algorithm X
 |  |
 | ------- |

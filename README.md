@@ -79,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/MufeeZ18/LeetCode-18/tree/master/0048-rotate-image) |
 | [0069-sqrtx](https://github.com/MufeeZ18/LeetCode-18/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/MufeeZ18/LeetCode-18/tree/master/0070-climbing-stairs) |
+| [0172-factorial-trailing-zeroes](https://github.com/MufeeZ18/LeetCode-18/tree/master/0172-factorial-trailing-zeroes) |
 | [0268-missing-number](https://github.com/MufeeZ18/LeetCode-18/tree/master/0268-missing-number) |
 | [1140-stone-game-ii](https://github.com/MufeeZ18/LeetCode-18/tree/master/1140-stone-game-ii) |
 | [1248-count-number-of-nice-subarrays](https://github.com/MufeeZ18/LeetCode-18/tree/master/1248-count-number-of-nice-subarrays) |

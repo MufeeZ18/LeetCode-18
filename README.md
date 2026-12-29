@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/MufeeZ18/LeetCode-18/tree/master/0042-trapping-rain-water) |
 | [0125-valid-palindrome](https://github.com/MufeeZ18/LeetCode-18/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/MufeeZ18/LeetCode-18/tree/master/0141-linked-list-cycle) |
+| [0148-sort-list](https://github.com/MufeeZ18/LeetCode-18/tree/master/0148-sort-list) |
 | [0295-find-median-from-data-stream](https://github.com/MufeeZ18/LeetCode-18/tree/master/0295-find-median-from-data-stream) |
 | [0876-middle-of-the-linked-list](https://github.com/MufeeZ18/LeetCode-18/tree/master/0876-middle-of-the-linked-list) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/MufeeZ18/LeetCode-18/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
@@ -63,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/MufeeZ18/LeetCode-18/tree/master/0004-median-of-two-sorted-arrays) |
+| [0148-sort-list](https://github.com/MufeeZ18/LeetCode-18/tree/master/0148-sort-list) |
 | [0190-reverse-bits](https://github.com/MufeeZ18/LeetCode-18/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/MufeeZ18/LeetCode-18/tree/master/0191-number-of-1-bits) |
 | [0240-search-a-2d-matrix-ii](https://github.com/MufeeZ18/LeetCode-18/tree/master/0240-search-a-2d-matrix-ii) |
@@ -163,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0049-group-anagrams](https://github.com/MufeeZ18/LeetCode-18/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/MufeeZ18/LeetCode-18/tree/master/0056-merge-intervals) |
+| [0148-sort-list](https://github.com/MufeeZ18/LeetCode-18/tree/master/0148-sort-list) |
 | [0242-valid-anagram](https://github.com/MufeeZ18/LeetCode-18/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/MufeeZ18/LeetCode-18/tree/master/0268-missing-number) |
 | [0295-find-median-from-data-stream](https://github.com/MufeeZ18/LeetCode-18/tree/master/0295-find-median-from-data-stream) |
@@ -268,6 +271,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0025-reverse-nodes-in-k-group](https://github.com/MufeeZ18/LeetCode-18/tree/master/0025-reverse-nodes-in-k-group) |
 | [0141-linked-list-cycle](https://github.com/MufeeZ18/LeetCode-18/tree/master/0141-linked-list-cycle) |
+| [0148-sort-list](https://github.com/MufeeZ18/LeetCode-18/tree/master/0148-sort-list) |
 | [0206-reverse-linked-list](https://github.com/MufeeZ18/LeetCode-18/tree/master/0206-reverse-linked-list) |
 | [0328-odd-even-linked-list](https://github.com/MufeeZ18/LeetCode-18/tree/master/0328-odd-even-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/MufeeZ18/LeetCode-18/tree/master/0876-middle-of-the-linked-list) |
@@ -318,4 +322,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0295-find-median-from-data-stream](https://github.com/MufeeZ18/LeetCode-18/tree/master/0295-find-median-from-data-stream) |
+## Merge Sort
+|  |
+| ------- |
+| [0148-sort-list](https://github.com/MufeeZ18/LeetCode-18/tree/master/0148-sort-list) |
 <!---LeetCode Topics End-->
